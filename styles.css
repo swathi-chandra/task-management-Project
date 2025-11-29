@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: linear-gradient(135deg, rgba(244, 244, 244, 0.8) 0%, rgba(224, 247, 250, 0.8) 100%), 
+                url('https://source.unsplash.com/featured/?abstract,light'); /* Added background picture with overlay */
+    background-size: cover; /* Scales image to cover the area */
+    background-position: center; /* Centers the image */
+    background-attachment: fixed; /* Keeps image fixed during scroll */
+    color: #333;
+    min-height: 100vh;
+}
+
+h1 {
+    text-align: center;
+    color: #8d0846;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.95); /* Semi-transparent white for readability over image */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border: 1px solid #ddd;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+input, button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #2196f3;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #1976d2;
+}
+
+.task {
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 4px;
+    background: #fafafa;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.task.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+    background: #e8f5e8;
+}
+
+.error {
+    color: red;
+    background: #ffebee;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 10px;
+    }
+    input, button {
+        width: 100%;
+    }
+    body {
+        margin: 10px;
+    }
+}      
